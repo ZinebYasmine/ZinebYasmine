@@ -45,10 +45,6 @@ MySQL · SQL Server · Git · GitHub
 
 Benchmarking BART, T5, and DistilBART for automatic text summarization using ROUGE metrics and the CNN/DailyMail dataset.
 
-**[InfoVis](https://github.com/ZinebYasmine/infovis)**
-
-An interactive dashboard exploring population and unemployment data across Algerian wilayas using ArcGIS, D3.js, and interactive visualizations.
-
 **[Lunar Lander DQN](https://github.com/ZinebYasmine/lunar-lander-dqn)**
 
 Training a Deep Q-Network agent to land a spacecraft using Deep Reinforcement Learning and OpenAI Gymnasium.
